@@ -1,16 +1,19 @@
-# flutter_application_5
+<p align="center"><img src="assets/header.svg" alt="E-Commerce App" width="100%"></p>
 
-A new Flutter project.
+A Flutter shopping app with onboarding, sign in, and a home screen with banners and a product list.
 
-## Getting Started
+## Built with
 
-This project is a starting point for a Flutter application.
+- Flutter and Dart
+- Bloc/Cubit for state (including a language cubit)
+- Dio for API requests and Hive for local storage
+- GetX for navigation, with a curved navigation bar and carousel UI
 
-A few resources to get you started if this is your first Flutter project:
+## Run it
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This is an early project and small in scope.
